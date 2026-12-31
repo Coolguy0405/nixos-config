@@ -26,7 +26,7 @@
     git
     opencode
     github-cli
-
+    tailscale
 
 
     # APPS
