@@ -48,6 +48,15 @@ in
   services.blueman.enable = true;
 
   # ──────────────────────────────────────────────────────────────────────────
+  # Tailscale
+  # ──────────────────────────────────────────────────────────────────────────
+  services.tailscale.enable = true;
+  services.tailscale.openFirewall = true;        # opens UDP 41641 for direct connections
+  networking.firewall.trustedInterfaces = [ "tailscale0" ];
+
+
+
+  # ──────────────────────────────────────────────────────────────────────────
   # Locale / input
   # ──────────────────────────────────────────────────────────────────────────
   time.timeZone = install.timeZone;

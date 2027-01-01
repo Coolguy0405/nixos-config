@@ -45,6 +45,7 @@
     steam
     prismlauncher
     gearlever
+    modrinth-app
 
 
     # PACKAGES
